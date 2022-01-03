@@ -4,6 +4,14 @@ O [Capítulo Estudantil IEEE RAS-UnB](http://sites.ieee.org/sb-unb/capitulos-est
 
 Atualmente, a RAS-UnB possui um projeto contínuo: a Edubot. Além disto, o Capítulo tenta promover eventos relacionados à robótica, como palestras e minicursos.
 
+# Nossa Missão 
+
+é fomentar o desenvolvimento e facilitar o intercâmbio de conhecimento científico e tecnológico em Robótica e Automação que beneficie os associados, a profissão e a humanidade.
+
+# Nossa Visão 
+
+é ser a organização mais reconhecida e respeitada em Robótica e Automação no Distrito Federal em 3 anos. (2024)
+
 # Contato
 
 Quer fazer parte ou desenvolver um projeto junto? Entre em contato! Nós estamos sempre abertos para novos membros e novos projetos. 
